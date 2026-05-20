@@ -1,0 +1,36 @@
+class Menu:
+    def mostrar_menu(self):
+        while True:
+            print("Menu de Opciones")
+            print("1: Depositar")
+            print("2: Retirar")
+            print("3: Enviar")
+            print("4: Cobrar")
+
+
+class CuentaBancaria:
+    def __init__(self, nombre_del_titular, contraseña, saldo, deposito, enviar, retirar, pagar, cobrar, tiempo_aire):
+        self.__nombre_del_titular = nombre_del_titular
+        self.__contraseña = contraseña
+        self.__saldo = saldo
+        self.__deposito = deposito
+        self.enviar = enviar
+        self.retirar = retirar
+        self.cobrar = cobrar
+
+    def informacion_del_titular (self):
+        print(self.__nombre_del_titular)
+        print(self.__contraseña )
+        print(self.__saldo) 
+
+    def mandar_dinero(self):
+        self.enviar = int(input("Cantidad a enviar: "))
+
+    def depositar(self):
+        self.depositar += saldo
+
+    def retirar(self):
+        self.retiar -= saldo
+
+
+    
